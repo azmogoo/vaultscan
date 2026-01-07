@@ -1,0 +1,6 @@
+/vaultscan
+*.exe
+*.test
+.DS_Store
+.idea/
+.vscode/
